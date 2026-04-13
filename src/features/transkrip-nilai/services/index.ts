@@ -1,0 +1,1 @@
+export { transkripService } from './transkripService';

@@ -1,0 +1,61 @@
+name: Deploy sivitas to VPS
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy to VPS via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        env:
+          REPO_URL: https://github.com/Alugra-Digital/sivitas.git
+          GIT_BRANCH: ${{ github.ref_name }}
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USERNAME }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT }}
+          envs: REPO_URL,GIT_BRANCH
+          script: |
+            echo "=== Starting sivitas deploy ==="
+            mkdir -p ~/apps/mora-app
+            cd ~/apps/mora-app
+
+            # Update repository
+            if [ ! -d ".git" ]; then
+              echo "Cloning repository..."
+              git clone $REPO_URL .
+            else
+              echo "Pulling latest changes..."
+              git fetch origin
+              git reset --hard origin/$GIT_BRANCH
+            fi
+
+            # Install dependencies
+            echo "=== Installing dependencies ==="
+            npm install
+
+            # Clean build cache
+            echo "=== Cleaning previous build cache ==="
+            rm -rf .next
+
+            # Build the project with production flag
+            echo "=== Building Next.js app ==="
+            NODE_ENV=production npm run build
+
+            # Stop if build fails
+            if [ $? -ne 0 ]; then
+                echo "ERROR: Build failed! Aborting restart."
+                exit 1
+            fi
+
+            # Restart the application
+            echo "=== Restarting application ==="
+            fuser -k 6969/tcp || true
+            NODE_ENV=production nohup npm run start > logs.txt 2>&1 </dev/null &
+
+            echo "=== DONE: Application is running at port 6969 ==="

@@ -1,0 +1,24 @@
+export interface SeminarHasil {
+  idTugasAkhirSeminar: number;
+  idJudulTugasAkhir: number;
+  nim: string;
+  namaMahasiswa: string;
+  judul: string;
+  jenis: "hasil";
+  ruangan?: string;
+  jadwal?: string;
+  sumberDana?: string;
+  status: "pending" | "submitted" | "approved" | "scheduled" | "completed" | "draft";
+  terkunci?: boolean;
+  fileTurnitin?: string;
+  myRoles?: string[];
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface SeminarHasilFilters {
+  search: string;
+  status: string;
+  startDate: string;
+  endDate: string;
+}

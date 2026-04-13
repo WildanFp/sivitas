@@ -1,0 +1,394 @@
+curl -X 'GET' \
+  'https://api.mora.alugra.dev/api/v1/akademik/katalog/list-katalog-bidangilmu?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "Data bidang ilmu retrieved successfully",
+  "path": "/akademik/katalog/list-katalog-bidangilmu?limit=1",
+  "date": "17-02-2026 03:27:22",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 7,
+  "totalPage": 7,
+  "data": [
+    {
+      "idBidangilmu": 12,
+      "namaBidangilmu": "Pendidikan TerapanKetiga",
+      "createdAt": "2024-12-24T07:52:17.000Z",
+      "updatedAt": "2024-12-24T07:52:17.000Z"
+    }
+  ]
+}
+
+curl -X 'GET' \
+  'https://api.mora.alugra.dev/api/v1/akademik/blok/list-akademik-blok?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "Success Show Akademik Blok",
+  "path": "/akademik/blok/list-akademik-blok?limit=1",
+  "date": "17-02-2026 03:30:10",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 1374,
+  "totalPage": 1374,
+  "data": [
+    {
+      "idBlok": "25165",
+      "idMatakuliah": 59,
+      "kodeBlok": "KUP1301",
+      "namaBlok": "KUP1301-2024-7",
+      "tahunAkademik": "2024",
+      "semester": 7,
+      "idDosen": 134,
+      "idsAdmin": "134",
+      "reminderset": "",
+      "linkFolder": null,
+      "status": 0,
+      "createdBy": null,
+      "updatedBy": null,
+      "createdAt": "2025-08-28T10:21:05.000Z",
+      "updatedAt": "2025-10-15T15:04:46.000Z",
+      "tanggalMulai": "2025-01-12T00:00:00.000Z",
+      "tanggalSelesai": "2025-02-12T00:00:00.000Z",
+      "idsSekretaris": "14",
+      "deskripsi": "asdfasdfsgugioipiopipoiopiopi",
+      "totalPbl": 12,
+      "namaDosen": "Prof. Dr.dr. Fitranto Arjadi, M.Kes"
+    }
+  ]
+}
+
+curl -X 'GET' \
+  'https://api.mora.alugra.dev/api/v1/akademik/list-katalog-matakuliah?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "Sukses menarik data matakuliah!",
+  "path": "/akademik/list-katalog-matakuliah?limit=1",
+  "date": "17-02-2026 03:35:01",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 112,
+  "totalPage": 112,
+  "data": [
+    {
+      "idMatakuliah": 156,
+      "idKelompokMatakuliah": 1,
+      "idMetodekuliah": 2,
+      "kodeMatakuliah": "SB25-114",
+      "namaMatakuliah": "Sistem Penyokong dan Gerak",
+      "sks": 4,
+      "sksTatapmuka": 0,
+      "sksPrakteklapangan": 0,
+      "sksSimulasi": 0,
+      "tanggalMulaiEfektif": "2025-10-03T00:00:00.000Z",
+      "tanggalAkhirEfektif": "2025-10-03T00:00:00.000Z",
+      "createdBy": null,
+      "updatedBy": null,
+      "createdAt": "2025-09-22T03:32:29.000Z",
+      "updatedAt": "2026-02-12T08:48:29.000Z",
+      "kodeNim": "G4A0",
+      "kurikulum": 2025,
+      "courseName": null,
+      "namaKelompokMatakuliah": "Pendidikan TerapanKetiga",
+      "namaMetodeKuliah": "Asistensi Kedokteran"
+    }
+  ]
+}
+
+curl -X 'GET' \
+  'https://api.mora.alugra.dev/api/v1/akademik/pegawai/list-pegawai?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "Data pegawai retrieved successfully",
+  "path": "/akademik/pegawai/list-pegawai?limit=1",
+  "date": "17-02-2026 03:35:29",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 7,
+  "totalPage": 7,
+  "data": [
+    {
+      "idPegawai": 2,
+      "namaPegawai": "Budi Setiawan, S.T., M.Kom.",
+      "jenisKelamin": "Laki-laki",
+      "noIndukPegawai": "199005152015031002",
+      "jabatanFungsional": "Lektor",
+      "jabatanStruktural": "Sekretaris Jurusan",
+      "kewarganegaraan": "WNI",
+      "tempatLahir": "Banyumas",
+      "tanggalLahir": "1990-05-15T00:00:00.000Z",
+      "nik": "3302011505900005",
+      "domisiliJalan": "Jl. HR Bunyamin No. 708",
+      "domisiliRw": "004",
+      "domisiliRt": "002",
+      "domisiliDusun": "Pabuaran",
+      "domisiliKelurahan": "Pabuaran",
+      "domisiliKodepos": "53124",
+      "noTelepon1": "081122334455",
+      "noTelepon2": "0281123456",
+      "email": "budi.setiawan@unsoed.ac.id",
+      "tanggalBergabung": "2015-03-01T00:00:00.000Z",
+      "lokasiKantor": "Gedung Dekanat Lantai 1",
+      "status": 1,
+      "foto": "profile-budi.jpg",
+      "uniqueCode": "l1wiin",
+      "idUnitKerja": 5,
+      "createdAt": null,
+      "updatedAt": null,
+      "updatedBy": null,
+      "createdBy": null,
+      "jenisKepegawaian": {
+        "idJenisKepegawaian": 1,
+        "namaJenisKepegawaian": "Pegawai Tetap"
+      },
+      "statusPernikahan": {
+        "idStatusPernikahan": 1,
+        "namaStatusPernikahan": "Lajang"
+      },
+      "agama": {
+        "idAgama": 1,
+        "namaAgama": "Islam"
+      },
+      "kotaDomisili": {
+        "idKota": 1,
+        "namaKota": "Surabaya"
+      },
+      "provinsiDomisili": {
+        "idProvinsi": 1,
+        "namaProvinsi": "Jawa Timur"
+      }
+    }
+  ]
+}
+
+curl -X 'GET' \
+  'https://api.mora.alugra.dev/api/v1/akademik/dosen/list-dosen?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "Success Show Dosen",
+  "path": "/akademik/dosen/list-dosen?limit=1",
+  "date": "17-02-2026 03:38:35",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 119,
+  "totalPage": 119,
+  "data": [
+    {
+      "idDosen": 237,
+      "namaDosen": "dr.Novita Herowati,M.M.,Sp.BA",
+      "jenisKelamin": "P",
+      "nip": "104",
+      "nidn": "104",
+      "jabatanStruktural": "Staff Dosen",
+      "kewarganegaraan": "Indonesia",
+      "tempatLahir": "Jakarta",
+      "tanggalLahir": "1990-07-26T00:00:00.000Z",
+      "nik": "8927435925454234",
+      "idAgama": 1,
+      "domisiliJalan": "jl. ketidakadilan",
+      "domisiliRt": "104",
+      "domisiliRw": "104",
+      "domisiliDusun": "santi",
+      "domisiliKelurahan": "liaw",
+      "domisiliKota": 142,
+      "domisiliProvinsi": 43,
+      "domisiliKodepos": 25342,
+      "noTelepon1": "2634563463",
+      "noTelepon2": "345634646",
+      "email": "novita.herowati@unsoed.ac.id",
+      "tanggalBergabung": "2025-12-11T00:00:00.000Z",
+      "noSkCpns": "104",
+      "tanggalSkCpns": "2120-03-20T00:00:00.000Z",
+      "tanggalPengangkatan": "2120-03-25T00:00:00.000Z",
+      "noSkPengangkatan": "104",
+      "lembagaPengangkatan": "Kementerian Pendidikan",
+      "pangkat": "-",
+      "golongan": "-",
+      "idStatusPernikahan": 2,
+      "lokasiKantor": "FK Gedung A",
+      "status": 105,
+      "foto": "//default_user.png",
+      "createdAt": "2025-08-21T12:53:33.000Z",
+      "namaJeniskepegawaian": "Pegawai Kontrak",
+      "namaStatuspernikahan": "Menikah",
+      "namaAgama": "Islam",
+      "namaKota": "BANGKA",
+      "namaProvinsi": "NANGRO ACEH DARUSSALAM",
+      "akademikBlok": [
+        {
+          "idBlok": 5,
+          "semester": 1,
+          "tahunAkademik": "2025/2026",
+          "idDosen": 237
+        }
+      ],
+      "totalMahasiswaBimbingan": "2",
+      "penjadwalanStatus": true
+    }
+  ]
+}
+
+curl -X 'GET' \
+  'https://api.mora.alugra.dev/api/v1/akademik/list-katalog-jeniskuliah?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "Sukses menarik data jenis kuliah!",
+  "path": "/akademik/list-katalog-jeniskuliah?limit=1",
+  "date": "17-02-2026 05:13:12",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 7,
+  "totalPage": 7,
+  "data": [
+    {
+      "idJeniskuliah": 15,
+      "deskripsi": "Praktek Lapangan",
+      "adaPresensi": 12,
+      "ujian": 12,
+      "createdAt": "2025-09-25T10:12:45.000Z",
+      "updatedAt": "2025-09-25T16:02:45.000Z",
+      "createdBy": null,
+      "updatedBy": null,
+      "mapingTutorTrainer": "maping_pbl",
+      "mapingPblMode": "otomatis",
+      "dosenPengajar": 0,
+      "reminder": 0
+    }
+  ]
+}
+
+curl -X 'GET' \
+  'https://api.mora.alugra.dev/api/v1/akademik/list-komponenevaluasi-blok?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "data komponen evaluasi akademik",
+  "path": "/akademik/list-komponenevaluasi-blok?limit=1",
+  "date": "17-02-2026 05:14:50",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 354,
+  "totalPage": 354,
+  "data": [
+    {
+      "idKomponenevaluasi": "468",
+      "idBlok": 23831,
+      "komponen": "Portofolio",
+      "bobot": "0",
+      "createdBy": null,
+      "updatedBy": null,
+      "createdAt": "2025-10-29T12:14:24.000Z",
+      "updatedAt": "2025-10-29T15:07:28.000Z"
+    }
+  ]
+}
+
+curl -X 'GET' \
+  'http://localhost:3002/api/v1/akademik/blok/list-jadwal-blok?limit=1' \
+  -H 'accept: application/json'
+
+{
+  "result": "success",
+  "detail": "Data blok jadwal",
+  "path": "/akademik/blok/list-jadwal-blok?limit=1",
+  "date": "18-02-2026 02:39:12",
+  "code": 200,
+  "version": "1.0.0",
+  "limit": 1,
+  "page": 1,
+  "total": 101,
+  "totalPage": 101,
+  "data": [
+    {
+      "idJadwal": 52,
+      "idBlok": 23823,
+      "idJeniskuliah": 2,
+      "idsBidangIlmu": [
+        "12",
+        "6",
+        "2"
+      ],
+      "kelompokpbls": "1",
+      "kodeJadwal": "P2342343",
+      "kodeKelas": "A",
+      "topikKuliah": "Nisi distinctio ad.",
+      "tanggal": "2025-02-25T00:00:00.000Z",
+      "jamMulai": "10:24:00",
+      "jamSelesai": "12:24:00",
+      "idDosen": 16,
+      "idDosentamu": null,
+      "idLokasi": 4,
+      "status": 1,
+      "themeColor": "rgb(13, 12, 12)",
+      "uniqueCode": null,
+      "namaMatakuliah": "Modul Persiapan Obat dan Alat",
+      "kodeBlok": "KUM1102",
+      "namaLokasi": "Ruang A23",
+      "namaDosen": "Dr. Budi Santoso, M.Sc",
+      "namaDosentamu": null,
+      "namaDosenklinik": null,
+      "jenisKuliah": "Praktikum Offline",
+      "hari": "Selasa",
+      "startAble": 0,
+      "qrAbsen": null
+    }
+  ]
+}
+
+curl -X 'POST' \
+  'https://api.mora.alugra.dev/api/v1/akademik/blok/update-akademik-blok/25161' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "idMatakuliah": 101,
+  "kodeBlok": "BLOK-KD01",
+  "namaBlok": "Blok Kedokteran Dasar I",
+  "deskripsi": "Deskripsi lengkap mengenai blok kedokteran dasar.",
+  "tahunAkademik": "2023/2024",
+  "semester": 1,
+  "idDosen": 15,
+  "idsSekretaris": [10, 12],
+  "idsAdmin": [5, 8],
+  "reminderset": [1, 2],
+  "linkFolder": "https://drive.google.com/drive/folders/xyz123",
+  "status": 1,
+  "tanggalMulai": "2024-02-01",
+  "tanggalSelesai": "2024-07-30",
+  "totalPbl": 14,
+  "updatedBy": 1
+}'
+
+curl -X 'POST' \
+  'https://api.mora.alugra.dev/api/v1/akademik/update-komponenevaluasi-blok/468' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "komponen": "Ujian Tengah Semester (UTS)",
+  "bobot": 30
+}'

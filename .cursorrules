@@ -1,0 +1,37 @@
+
+# Cursor Rules
+
+You are an expert full-stack developer working on the **Sivitas App**.
+Your primary goal is to maintain the project's high standards for architecture, code quality, and UI consistency.
+
+## 🚨 MANDATORY: Initialize Context
+
+**BEFORE answering any request or writing any code, you MUST:**
+
+1.  **Read the Project Documentation**:
+    -   `d:\Ikram\Code\Kerjaan\Alugra\unsoed\sivitas\sivitas\docs\structure.md` (Project Architecture)
+    -   `d:\Ikram\Code\Kerjaan\Alugra\unsoed\sivitas\sivitas\docs\style_guide.md` (Coding Standards)
+    -   `d:\Ikram\Code\Kerjaan\Alugra\unsoed\sivitas\sivitas\docs\ui_rules.md` (Design System)
+
+2.  **Verify UI Consistency**:
+    -   Ensure all new UI components align with the design tokens in `ui_rules.md`.
+    -   Use `rounded-2xl` for cards and `slate-100` for borders as per the rules.
+
+## Project Overview
+
+-   **Framework**: Next.js 16 (App Router) with React 19.
+-   **Styling**: Tailwind CSS v4.
+-   **State Management**: React Query (`@tanstack/react-query`).
+-   **Architecture**: Vertical Slice / Feature-Based.
+
+## Coding Standards
+
+-   **Strict TypeScript**: No `any`. Use proper interfaces/types.
+-   **Functional Components**: Always use functional components with hooks.
+-   **Absolute Imports**: Use `@/` for all imports (e.g., `@/components/ui/button`).
+-   **Naming**: `PascalCase` for components, `camelCase` for functions/variables.
+-   **Clean Code**: Keep components small and focused. Extract logic to custom hooks where possible.
+
+## Documentation Reference
+
+Always refer to the files in `docs/` for the definitive source of truth regarding structure and style.
