@@ -20,7 +20,7 @@
 }
 
 .bubble-menu .bubble {
-  --bubble-size: 48px;
+  --bubble-size: 60px;
   width: var(--bubble-size);
   height: var(--bubble-size);
   border-radius: 50%;
@@ -59,12 +59,13 @@
 }
 
 .bubble-menu .logo-content {
-  --logo-max-height: 60%;
+  --logo-max-height: 85%;
   --logo-max-width: 100%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 120px;
+  min-width: 140px;
+  width: auto;
   height: 100%;
 }
 
@@ -113,7 +114,7 @@
 
 @media (min-width: 768px) {
   .bubble-menu .bubble {
-    --bubble-size: 56px;
+    --bubble-size: 72px;
   }
 
   .bubble-menu .logo-bubble {
